@@ -238,7 +238,7 @@ if __name__ == "__main__":
 
     eval_cnt = 0
 
-    if args.policy.lower() == 'iql_score_weight_cvae' and args.policy.lower() == 'iql_score_weight_cvae_filter_inside':
+    if args.policy.lower() in ('iql_score_weight_cvae', 'iql_score_weight_cvae_filter_inside'):
         if config['policy_regu']:
             policy.train_vae(tar_replay_buffer, config['batch_size'], writer)
     
