@@ -600,7 +600,7 @@ def pipeline(args):
                                         learned_sinusoidal_dim = 16,
                                         activation = "relu",
                                         layer_norm = False,
-                                        cond_dim = None,
+                                        cond_dim = 256,
                                         emb_dim=128,
                                         timestep_emb_type="positional")
 
